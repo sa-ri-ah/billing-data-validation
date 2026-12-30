@@ -1,0 +1,25 @@
+check_id,severity,record_id,detail
+FS-01,High,CHG1005,"Appears 2 times with prices: 48.00, 52.00"
+FS-02,High,CHG1008,"No revenue code for ""Urinalysis"""
+FS-03,Medium,CHG1011,"No cost center for ""Hand X-ray, 3 views"""
+FS-04,High,CHG1023,"Active code with price 0.00 for ""Venipuncture"""
+INV-01,High,INV-20026,Code CHG1099 does not exist in the fee schedule
+INV-02,High,INV-20057,Code CHG1017 is marked inactive but was billed on 2026-09-12
+INV-03,Medium,INV-20004,Billed 275.00 per unit vs fee schedule price 250.00 (difference 25.00)
+INV-03,Medium,INV-20019,Billed 144.00 per unit vs fee schedule price 160.00 (difference -16.00)
+INV-03,Medium,INV-20042,Billed 265.00 per unit vs fee schedule price 250.00 (difference 15.00)
+INV-04,High,INV-20034,Billed 135.00 but 1 x 35.00 = 35.00
+INV-04,High,INV-20068,Billed 690.00 but 0 x 690.00 = 0.00
+INV-05,Medium,INV-20068,Units = 0 for code CHG1003
+REC-01,Medium,INV-20008,"No payment posted, 1400.00 billed to Harbor Mutual on 2026-08-13"
+REC-01,Medium,INV-20023,"No payment posted, 22.00 billed to Harbor Mutual on 2026-07-05"
+REC-01,Medium,INV-20050,"No payment posted, 1050.00 billed to Northwind Health Plan on 2026-07-29"
+REC-01,Medium,INV-20072,"No payment posted, 35.00 billed to Self-pay on 2026-08-24"
+REC-02,Medium,INV-20013,"Billed 690.00, paid 615.00, adjusted 0.00, open balance 75.00"
+REC-02,Medium,INV-20031,"Billed 410.00, paid 288.00, adjusted 82.00, open balance 40.00"
+REC-02,Medium,INV-20061,"Billed 410.00, paid 267.50, adjusted 102.50, open balance 40.00"
+REC-03,High,INV-20016,"Billed 690.00, paid 1035.00, adjusted 345.00, overpaid by 690.00"
+REC-03,High,INV-20045,"Billed 2600.00, paid 1870.00, adjusted 780.00, overpaid by 50.00"
+REC-04,High,INV-20016,"2 payments of 517.50 on 2026-09-05 (PMT-70015, PMT-70016)"
+REC-05,High,PMT-70078,"Payment of 120.00 points to INV-29991, which does not exist"
+REC-05,High,PMT-70079,"Payment of 120.00 points to INV-29992, which does not exist"

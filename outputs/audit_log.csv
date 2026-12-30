@@ -1,0 +1,15 @@
+run_at,check_id,check_name,source_file,exceptions_found,result
+2026-12-29 21:24:37 UTC,FS-01,Duplicate charge codes in the fee schedule,01_fee_schedule_checks.sql,1,REVIEW
+2026-12-29 21:24:37 UTC,FS-02,Missing revenue code,01_fee_schedule_checks.sql,1,REVIEW
+2026-12-29 21:24:37 UTC,FS-03,Missing cost center,01_fee_schedule_checks.sql,1,REVIEW
+2026-12-29 21:24:37 UTC,FS-04,Zero or negative price on an active code,01_fee_schedule_checks.sql,1,REVIEW
+2026-12-29 21:24:37 UTC,INV-01,Charge code not found in the fee schedule,02_invoice_checks.sql,1,REVIEW
+2026-12-29 21:24:37 UTC,INV-02,Retired code still being billed,02_invoice_checks.sql,1,REVIEW
+2026-12-29 21:24:37 UTC,INV-03,Billed price differs from the fee schedule price,02_invoice_checks.sql,3,REVIEW
+2026-12-29 21:24:37 UTC,INV-04,Billed amount does not equal units x unit price,02_invoice_checks.sql,2,REVIEW
+2026-12-29 21:24:37 UTC,INV-05,Zero or negative units,02_invoice_checks.sql,1,REVIEW
+2026-12-29 21:24:37 UTC,REC-01,Invoice with no payment posted,03_reconciliation_checks.sql,4,REVIEW
+2026-12-29 21:24:37 UTC,REC-02,Open balance: paid + adjustment is LESS than billed,03_reconciliation_checks.sql,3,REVIEW
+2026-12-29 21:24:37 UTC,REC-03,Overpayment: paid + adjustment is MORE than billed,03_reconciliation_checks.sql,2,REVIEW
+2026-12-29 21:24:37 UTC,REC-04,Possible duplicate payment,03_reconciliation_checks.sql,1,REVIEW
+2026-12-29 21:24:37 UTC,REC-05,Payment that does not match any invoice,03_reconciliation_checks.sql,2,REVIEW

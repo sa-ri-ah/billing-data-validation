@@ -1,0 +1,6 @@
+payer,invoices,billed,collected,adjusted,open_balance
+Harbor Mutual,12,8810.0,5539.6,1848.4,1422.0
+Northwind Health Plan,19,8219.0,5776.3,2042.7,400.0
+Self-pay,17,7145.0,7035.0,0.0,110.0
+Bluepeak Insurance,22,11488.0,8381.6,3066.4,40.0
+State Medicaid (fictional),10,12115.0,8598.6,3566.4,-50.0
